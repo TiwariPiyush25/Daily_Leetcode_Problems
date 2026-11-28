@@ -371,6 +371,7 @@ Hello,
 | [3876-construct-uniform-parity-array-ii](https://github.com/TiwariPiyush25/Daily_Leetcode_Problems/tree/master/3876-construct-uniform-parity-array-ii) |
 | [3903-smallest-stable-index-i](https://github.com/TiwariPiyush25/Daily_Leetcode_Problems/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/TiwariPiyush25/Daily_Leetcode_Problems/tree/master/3904-smallest-stable-index-ii) |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/TiwariPiyush25/Daily_Leetcode_Problems/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 | [3974-maximum-total-sum-of-k-selected-elements](https://github.com/TiwariPiyush25/Daily_Leetcode_Problems/tree/master/3974-maximum-total-sum-of-k-selected-elements) |
 | [3975-filter-occupied-intervals](https://github.com/TiwariPiyush25/Daily_Leetcode_Problems/tree/master/3975-filter-occupied-intervals) |
 | [3998-minimum-operations-to-equalize-array](https://github.com/TiwariPiyush25/Daily_Leetcode_Problems/tree/master/3998-minimum-operations-to-equalize-array) |
@@ -607,6 +608,7 @@ Hello,
 | [3727-maximum-alternating-sum-of-squares](https://github.com/TiwariPiyush25/Daily_Leetcode_Problems/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3731-find-missing-elements](https://github.com/TiwariPiyush25/Daily_Leetcode_Problems/tree/master/3731-find-missing-elements) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/TiwariPiyush25/Daily_Leetcode_Problems/tree/master/3867-sum-of-gcd-of-formed-pairs) |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/TiwariPiyush25/Daily_Leetcode_Problems/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 | [3974-maximum-total-sum-of-k-selected-elements](https://github.com/TiwariPiyush25/Daily_Leetcode_Problems/tree/master/3974-maximum-total-sum-of-k-selected-elements) |
 | [3975-filter-occupied-intervals](https://github.com/TiwariPiyush25/Daily_Leetcode_Problems/tree/master/3975-filter-occupied-intervals) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/TiwariPiyush25/Daily_Leetcode_Problems/tree/master/4065-rearrange-array-by-removing-distinct-values) |
@@ -646,6 +648,7 @@ Hello,
 | [3342-find-minimum-time-to-reach-last-room-ii](https://github.com/TiwariPiyush25/Daily_Leetcode_Problems/tree/master/3342-find-minimum-time-to-reach-last-room-ii) |
 | [3507-minimum-pair-removal-to-sort-array-i](https://github.com/TiwariPiyush25/Daily_Leetcode_Problems/tree/master/3507-minimum-pair-removal-to-sort-array-i) |
 | [3604-minimum-time-to-reach-destination-in-directed-graph](https://github.com/TiwariPiyush25/Daily_Leetcode_Problems/tree/master/3604-minimum-time-to-reach-destination-in-directed-graph) |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/TiwariPiyush25/Daily_Leetcode_Problems/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/TiwariPiyush25/Daily_Leetcode_Problems/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 | [4065-rearrange-array-by-removing-distinct-values](https://github.com/TiwariPiyush25/Daily_Leetcode_Problems/tree/master/4065-rearrange-array-by-removing-distinct-values) |
 ## Math
@@ -1816,6 +1819,7 @@ Hello,
 | [3684-maximize-sum-of-at-most-k-distinct-elements](https://github.com/TiwariPiyush25/Daily_Leetcode_Problems/tree/master/3684-maximize-sum-of-at-most-k-distinct-elements) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/TiwariPiyush25/Daily_Leetcode_Problems/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/TiwariPiyush25/Daily_Leetcode_Problems/tree/master/3789-minimum-cost-to-acquire-required-items) |
+| [3947-maximum-number-of-items-from-sale-ii](https://github.com/TiwariPiyush25/Daily_Leetcode_Problems/tree/master/3947-maximum-number-of-items-from-sale-ii) |
 | [3974-maximum-total-sum-of-k-selected-elements](https://github.com/TiwariPiyush25/Daily_Leetcode_Problems/tree/master/3974-maximum-total-sum-of-k-selected-elements) |
 ## Interactive
 |  |
